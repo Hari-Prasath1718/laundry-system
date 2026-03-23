@@ -25,11 +25,8 @@ p {
 
 thead tr,
 th {
-
-    border: 2px solid var(--box-clr);
-    color: var(--box-clr);
+    border: 1px solid #dee2e6;
     text-align: center;
-    background-color: rgba(255, 255, 255, 0.797);
 }
 
 
@@ -37,7 +34,7 @@ tbody tr,
 td {
 
     background-color: rgba(255, 255, 255, 0.797);
-    border: 2px solid var(--box-clr);
+    border: 1px solid #dee2e6;
 }
 
 .total-amd {
@@ -191,5 +188,55 @@ button {
 .all-move-btn:hover {
     background-color: var(--black-clr);
     color: var(--white-clr);
+
+}
+
+.expense-src-btn {
+    border: none;
+    background-color: rgba(255, 255, 255, 0.863);
+    border-radius: 5px;
+    transition: all 0.9s ease;
+    padding: 6px;
+    width: 100%;
+}
+
+.expense-src-btn:hover {
+    background-color: var(--black-clr);
+    color: var(--white-clr);
+}
+
+.sel-box {
+    display: block;
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: var(--bs-border-radius);
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+.sel-box:focus{
+    outline: none;
+}
+    .sbt-btn {
+    width: 100%;
+    border: 1px solid var(--silver-clr) ;
+    background-color: var(--white-clr);
+    border-radius: 6px;
+    padding: 6px 0px 6px 0px;
+    transition: all 0.8s ease;
+}
+
+.sbt-btn:hover {
+    background-color: var(--black-clr);
+    color: var(--white-clr);
+    transform: scale(1.03);
 
 }
